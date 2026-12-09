@@ -1,0 +1,269 @@
+.desktop {
+  background-color: #ffffff;
+  width: 100%;
+  min-width: 1440px;
+  min-height: 1024px;
+  position: relative;
+}
+
+.desktop .rectangle {
+  position: absolute;
+  top: 26px;
+  left: 32px;
+  width: 1394px;
+  height: 172px;
+  background-color: #d9d9d9;
+}
+
+.desktop .text-wrapper {
+  position: absolute;
+  top: 75px;
+  left: 525px;
+  font-family: "Inter-Regular", Helvetica;
+  font-weight: 400;
+  color: #000000;
+  font-size: 48px;
+  letter-spacing: 0;
+  line-height: normal;
+}
+
+.desktop .div {
+  position: absolute;
+  top: 73px;
+  left: 720px;
+  font-family: "Inter-Regular", Helvetica;
+  font-weight: 400;
+  color: #000000;
+  font-size: 48px;
+  letter-spacing: 0;
+  line-height: normal;
+}
+
+.desktop .text-wrapper-2 {
+  position: absolute;
+  top: 75px;
+  left: 902px;
+  font-family: "Inter-Regular", Helvetica;
+  font-weight: 400;
+  color: #000000;
+  font-size: 48px;
+  letter-spacing: 0;
+  line-height: normal;
+}
+
+.desktop .text-wrapper-3 {
+  position: absolute;
+  top: 73px;
+  left: 80px;
+  font-family: "Inter-Regular", Helvetica;
+  font-weight: 400;
+  color: #000000;
+  font-size: 48px;
+  letter-spacing: 0;
+  line-height: normal;
+}
+
+.desktop .rectangle-2 {
+  position: absolute;
+  top: 220px;
+  left: 887px;
+  width: 509px;
+  height: 732px;
+  background-color: #d9d9d9;
+}
+
+.desktop .text-wrapper-4 {
+  position: absolute;
+  top: 257px;
+  left: 890px;
+  font-family: "Inter-Regular", Helvetica;
+  font-weight: 400;
+  color: #000000;
+  font-size: 48px;
+  letter-spacing: 0;
+  line-height: normal;
+}
+
+.desktop .rectangle-3 {
+  position: absolute;
+  top: 412px;
+  left: 922px;
+  width: 435px;
+  height: 69px;
+  background-color: #0d06e8;
+}
+
+.desktop .text-wrapper-5 {
+  position: absolute;
+  top: 418px;
+  left: 1023px;
+  font-family: "Inter-Regular", Helvetica;
+  font-weight: 400;
+  color: #ffffff;
+  font-size: 48px;
+  letter-spacing: 0;
+  line-height: normal;
+}
+
+.desktop .rectangle-4 {
+  position: absolute;
+  top: 527px;
+  left: 926px;
+  width: 431px;
+  height: 71px;
+  background-color: #0d06e8;
+}
+
+.desktop .rectangle-5 {
+  position: absolute;
+  top: 650px;
+  left: 926px;
+  width: 431px;
+  height: 71px;
+  background-color: #0d06e8;
+}
+
+.desktop .rectangle-6 {
+  position: absolute;
+  top: 855px;
+  left: 902px;
+  width: 480px;
+  height: 75px;
+  background-color: #0d06e8;
+}
+
+.desktop .text-wrapper-6 {
+  position: absolute;
+  top: 860px;
+  left: 922px;
+  font-family: "Inter-Regular", Helvetica;
+  font-weight: 400;
+  color: #ffffff;
+  font-size: 48px;
+  letter-spacing: 0;
+  line-height: normal;
+}
+
+.desktop .rectangle-7 {
+  position: absolute;
+  top: 69px;
+  left: 1135px;
+  width: 248px;
+  height: 86px;
+  background-color: #1738f1;
+}
+
+.desktop .rectangle-8 {
+  position: absolute;
+  top: 883px;
+  left: 93px;
+  width: 349px;
+  height: 69px;
+  background-color: #0d06e8;
+}
+
+.desktop .text-wrapper-7 {
+  position: absolute;
+  top: 889px;
+  left: 122px;
+  font-family: "Inter-Regular", Helvetica;
+  font-weight: 400;
+  color: #ffffff;
+  font-size: 40px;
+  letter-spacing: 0;
+  line-height: normal;
+  white-space: nowrap;
+}
+
+.desktop .rectangle-9 {
+  position: absolute;
+  top: 235px;
+  left: 80px;
+  width: 412px;
+  height: 56px;
+  background-color: #0d06e8;
+}
+
+.desktop .text-wrapper-8 {
+  position: absolute;
+  top: 365px;
+  left: 61px;
+  font-family: "Inter-Regular", Helvetica;
+  font-weight: 400;
+  color: #000000;
+  font-size: 96px;
+  letter-spacing: 0;
+  line-height: normal;
+}
+
+.desktop .text-wrapper-9 {
+  position: absolute;
+  top: 479px;
+  left: 220px;
+  font-family: "Inter-Regular", Helvetica;
+  font-weight: 400;
+  color: #000000;
+  font-size: 96px;
+  letter-spacing: 0;
+  line-height: normal;
+}
+
+.desktop .join-us-for-an {
+  position: absolute;
+  top: 669px;
+  left: 88px;
+  font-family: "Inter-Regular", Helvetica;
+  font-weight: 400;
+  color: #000000;
+  font-size: 32px;
+  letter-spacing: 0;
+  line-height: normal;
+}
+
+.desktop .text-wrapper-10 {
+  position: absolute;
+  top: 537px;
+  left: 974px;
+  font-family: "Inter-Regular", Helvetica;
+  font-weight: 400;
+  color: #ffffff;
+  font-size: 48px;
+  letter-spacing: 0;
+  line-height: normal;
+}
+
+.desktop .text-wrapper-11 {
+  position: absolute;
+  top: 654px;
+  left: 970px;
+  font-family: "Inter-Regular", Helvetica;
+  font-weight: 400;
+  color: #ffffff;
+  font-size: 48px;
+  letter-spacing: 0;
+  line-height: normal;
+}
+
+.desktop .text-wrapper-12 {
+  position: absolute;
+  top: 83px;
+  left: 1196px;
+  font-family: "Inter-Regular", Helvetica;
+  font-weight: 400;
+  color: #ffffff;
+  font-size: 48px;
+  letter-spacing: 0;
+  line-height: normal;
+}
+
+.desktop .text-wrapper-13 {
+  position: absolute;
+  top: 243px;
+  left: 99px;
+  font-family: "Inter-Regular", Helvetica;
+  font-weight: 400;
+  color: #ffffff;
+  font-size: 32px;
+  letter-spacing: 0;
+  line-height: normal;
+}
